@@ -1,0 +1,52 @@
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Secrets
+*.key
+*.pem
+secrets/
+
+# API Keys & Tokens
+.api_key
+.token
+.credentials
+
+# OS Files
+.DS_Store
+Thumbs.db
+.windows-thumbnail.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-*
+
+# Node (if using Node-based automation)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python (if using Python-based automation)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+.tmp/
+.temp/
+
+# Large files
+*.mp4
+*.mov
+*.avi
